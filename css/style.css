@@ -87,7 +87,7 @@ img.svg{
 }
 .constructify_tm_overlay_window.color{
 	display: block;
-	background-color: rgba(0,0,0,.97);
+	/*--background-color: rgba(0,0,0,.97);--*/
 }
 .constructify_tm_section{
 	width: 100%;
@@ -427,8 +427,8 @@ img.svg{
 	     -o-transition: all .3s ease;
 	        transition: all .3s ease;
 }
-.constructify_tm_wrapper_all .main_leftpart .short_contact_wrap ul li a.colored .svg{color: #ff8f03;}
-.constructify_tm_wrapper_all .main_leftpart .short_contact_wrap ul li a:hover .svg{color: #ff8f03;}
+.constructify_tm_wrapper_all .main_leftpart .short_contact_wrap ul li a.colored .svg{color: #cd1d2b;}
+.constructify_tm_wrapper_all .main_leftpart .short_contact_wrap ul li a:hover .svg{color: #cd1d2b;}
 .constructify_tm_wrapper_all .main_leftpart .social_wrap{
 	position: relative;
 	padding-top: 54px;
@@ -1357,13 +1357,12 @@ img.svg{
 	background-position: center;
 	background-size: cover;
 }
-.constructify_tm_hero_header_wrap .carousel_wrap ul .owl-item:nth-child(1) li .image{background-image: url(..//img/slider/7.jpg);}
-.constructify_tm_hero_header_wrap .carousel_wrap ul .owl-item:nth-child(2) li .image{background-image: url(..//img/slider/8.jpg);}
-.constructify_tm_hero_header_wrap .carousel_wrap ul .owl-item:nth-child(3) li .image{background-image: url(..//img/slider/4.jpg);}
-.constructify_tm_hero_header_wrap .carousel_wrap ul .owl-item:nth-child(4) li .image{background-image: url(..//img/slider/9.jpg);}
-.constructify_tm_hero_header_wrap .carousel_wrap ul .owl-item:nth-child(5) li .image{background-image: url(..//img/slider/1.jpg);}
-.constructify_tm_hero_header_wrap .carousel_wrap ul .owl-item:nth-child(6) li .image{background-image: url(..//img/slider/12.jpg);}
-.constructify_tm_hero_header_wrap .overlay_color{
+.constructify_tm_hero_header_wrap .carousel_wrap ul .owl-item:nth-child(1) li .image{background-image: url(..//img/slider/01.png);}
+.constructify_tm_hero_header_wrap .carousel_wrap ul .owl-item:nth-child(2) li .image{background-image: url(..//img/slider/04.png);}
+.constructify_tm_hero_header_wrap .carousel_wrap ul .owl-item:nth-child(3) li .image{background-image: url(..//img/slider/03.png);}
+
+.constructify_tm_hero_header_wrap .overlay_color
+{
 	position: absolute;
 	top: 0px;
 	bottom: 0px;
@@ -1630,7 +1629,7 @@ img.svg{
 	top: 3px;
 	width: 26px;
 	height: 26px;
-	border: 2px solid #ff8f03;
+	border: 2px solid #cd1d2b;
 	text-align: center;
 }
 .constructify_tm_highlights_wrap ul li .title_holder .shape span{
@@ -2105,7 +2104,7 @@ img.svg{
 	clear: both;
 	float: left;
 	position: relative;
-	border: 15px solid #0e2424;
+	border: 15px solid #cd1d2b;
 	padding: 70px 45px 53px 45px;
 	
 	-webkit-box-sizing: border-box; /* Safari/Chrome, other WebKit */
@@ -2118,7 +2117,7 @@ img.svg{
 	right: 0px;
 	bottom: 0px;
 	top: 100%;
-	background-color: #0e2424;
+	background-color: #cd1d2b;
 	z-index: -2;
 	
 	-webkit-transition: all .3s ease;
@@ -2738,7 +2737,7 @@ img.svg{
 	height: auto;
 	clear: both;
 	float: left;
-	border: 15px solid #0e2424;
+	border: 15px solid #cd1d2b;
 	margin-bottom: 150px;
 	
 	-webkit-box-sizing: border-box; /* Safari/Chrome, other WebKit */
@@ -2766,8 +2765,8 @@ img.svg{
 }
 .constructify_tm_request_wrap .constructify_tm_button_wrap{margin-bottom: 22px;}
 .constructify_tm_button_wrap.yellow a{
-	background-color: #ff8f03;
-	color: #14141c;
+	background-color: #cd1d2b;
+	color: #eee;
 }
 .constructify_tm_button_wrap.yellow a:hover{
 	background-color: #14141c;
@@ -2789,7 +2788,7 @@ img.svg{
 	display: block;
     content: '';
     position: absolute;
-    border-right: 280px solid #ff8f03;
+    border-right: 280px solid #cd1d2b;
     border-top: 227px solid transparent;
     bottom: 0px;
     right: 0px;
@@ -6210,7 +6209,7 @@ img.svg{
 	display: block;
     width: 29px;
     height: 29px;
-    background-color: #ff8f03;
+    background-color: #cd1d2b;
     position: absolute;
     left: 11px;
     top: 0px;
@@ -6241,7 +6240,7 @@ img.svg{
     text-transform: uppercase;
     font-size: 10px;
     line-height: 1;
-    color: #999;
+    color: #211f1f;
     letter-spacing: 0px;
     font-weight: 700;
     white-space: nowrap;
